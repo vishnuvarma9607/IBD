@@ -1,0 +1,40 @@
+{
+  "gold_cases_count": 10,
+  "entity_extraction_precision": 0.9524,
+  "entity_extraction_recall": 0.9524,
+  "relationship_extraction_precision": 1.0,
+  "relationship_extraction_recall": 0.9,
+  "synapse_classification_accuracy": 0.9,
+  "relationship_direction_accuracy": 0.9,
+  "provenance_accuracy": 0.9,
+  "duplicate_node_detection_accuracy": 1.0,
+  "duplicate_synapse_reuse_accuracy": 0.3333,
+  "no_spurious_types_created": false,
+  "new_relationship_registration_accuracy": 0.5,
+  "new_synapse_memory_retrieval_accuracy": 0.5,
+  "new_intent_association_accuracy": 0.5,
+  "new_type_details": [
+    {
+      "sentence": "Fuel Injector atomizes Liquid Fuel.",
+      "expected_new_type": "atomizes",
+      "registered": [
+        "atomizes"
+      ],
+      "in_synapse_memory": true,
+      "mapped_intents": [
+        "FUNCTION"
+      ],
+      "intent_map_synced": true
+    },
+    {
+      "sentence": "Rectifier Bridge rectifies Alternating Current.",
+      "expected_new_type": "rectifies",
+      "registered": [
+        "rectify"
+      ],
+      "in_synapse_memory": false,
+      "mapped_intents": [],
+      "intent_map_synced": false
+    }
+  ]
+}

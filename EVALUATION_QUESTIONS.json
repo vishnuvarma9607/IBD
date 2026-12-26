@@ -1,0 +1,482 @@
+{
+  "seed": 42,
+  "count": 45,
+  "questions": [
+    {
+      "question_id": "Q01",
+      "domain": "Engine and Powertrain",
+      "question": "What is an Internal Combustion Engine?",
+      "expected_intents": [
+        "DEFINITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Internal Combustion Engine"
+    },
+    {
+      "question_id": "Q02",
+      "domain": "Engine and Powertrain",
+      "question": "What components does an Internal Combustion Engine consist of?",
+      "expected_intents": [
+        "COMPOSITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Internal Combustion Engine"
+    },
+    {
+      "question_id": "Q03",
+      "domain": "Engine and Powertrain",
+      "question": "What is the function of a Crankshaft?",
+      "expected_intents": [
+        "FUNCTION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Crankshaft"
+    },
+    {
+      "question_id": "Q04",
+      "domain": "Engine and Powertrain",
+      "question": "What does a Turbocharger compress and what effect does it have on engine volumetric efficiency?",
+      "expected_intents": [
+        "FUNCTION",
+        "EFFECT"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Turbocharger"
+    },
+    {
+      "question_id": "Q05",
+      "domain": "Engine and Powertrain",
+      "question": "What causes Engine Knock?",
+      "expected_intents": [
+        "CAUSE"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Engine Knock"
+    },
+    {
+      "question_id": "Q06",
+      "domain": "Engine and Powertrain",
+      "question": "At what RPM range does an Internal Combustion Engine typically operate?",
+      "expected_intents": [
+        "QUANTITY"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Internal Combustion Engine"
+    },
+    {
+      "question_id": "Q07",
+      "domain": "Engine and Powertrain",
+      "question": "How does a connecting rod relate to the pistons and crankshaft?",
+      "expected_intents": [
+        "RELATIONSHIP"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "connecting rod"
+    },
+    {
+      "question_id": "Q08",
+      "domain": "Engine and Powertrain",
+      "question": "What are the sequential stages of a four-stroke spark-ignition engine?",
+      "expected_intents": [
+        "PROCESS"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "four-stroke spark-ignition engine"
+    },
+    {
+      "question_id": "Q09",
+      "domain": "Engine and Powertrain",
+      "question": "What controls the opening and closing of engine valves?",
+      "expected_intents": [
+        "FUNCTION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "engine valves"
+    },
+    {
+      "question_id": "Q10",
+      "domain": "Engine and Powertrain",
+      "question": "How is chemical energy transformed in the Combustion Chamber and where is fuel delivered?",
+      "expected_intents": [
+        "PROCESS",
+        "RELATIONSHIP"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Combustion Chamber"
+    },
+    {
+      "question_id": "Q11",
+      "domain": "Engine and Powertrain",
+      "question": "What happens to the air-fuel mixture during compression and ignition in the cylinder?",
+      "expected_intents": [
+        "PROCESS",
+        "CAUSE"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Air-Fuel Mixture"
+    },
+    {
+      "question_id": "Q12",
+      "domain": "Engine and Powertrain",
+      "question": "How does torque flow from the Transmission to the Drive Wheels?",
+      "expected_intents": [
+        "RELATIONSHIP",
+        "PROCESS"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Transmission"
+    },
+    {
+      "question_id": "Q13",
+      "domain": "Cooling and Lubrication",
+      "question": "What components does the Cooling System consist of?",
+      "expected_intents": [
+        "COMPOSITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Cooling System"
+    },
+    {
+      "question_id": "Q14",
+      "domain": "Cooling and Lubrication",
+      "question": "Where is the Radiator mounted?",
+      "expected_intents": [
+        "LOCATION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Radiator"
+    },
+    {
+      "question_id": "Q15",
+      "domain": "Cooling and Lubrication",
+      "question": "What components does Engine Coolant cool?",
+      "expected_intents": [
+        "FUNCTION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Engine Coolant"
+    },
+    {
+      "question_id": "Q16",
+      "domain": "Cooling and Lubrication",
+      "question": "What causes Engine Overheating?",
+      "expected_intents": [
+        "CAUSE"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Engine Overheating"
+    },
+    {
+      "question_id": "Q17",
+      "domain": "Cooling and Lubrication",
+      "question": "What is the operating temperature of Engine Coolant and what regulates coolant flow?",
+      "expected_intents": [
+        "QUANTITY",
+        "FUNCTION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Engine Coolant"
+    },
+    {
+      "question_id": "Q18",
+      "domain": "Cooling and Lubrication",
+      "question": "What does the Water Pump do to Engine Coolant and what does the Cooling Fan increase?",
+      "expected_intents": [
+        "FUNCTION",
+        "EFFECT"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Water Pump"
+    },
+    {
+      "question_id": "Q19",
+      "domain": "Cooling and Lubrication",
+      "question": "What components are in the Lubrication System?",
+      "expected_intents": [
+        "COMPOSITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Lubrication System"
+    },
+    {
+      "question_id": "Q20",
+      "domain": "Cooling and Lubrication",
+      "question": "What does Engine Oil lubricate and at what pressure does it operate?",
+      "expected_intents": [
+        "FUNCTION",
+        "QUANTITY"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Engine Oil"
+    },
+    {
+      "question_id": "Q21",
+      "domain": "Braking Systems",
+      "question": "What components does the Hydraulic Braking System consist of?",
+      "expected_intents": [
+        "COMPOSITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Hydraulic Braking System"
+    },
+    {
+      "question_id": "Q22",
+      "domain": "Braking Systems",
+      "question": "How do the Master Cylinder, Brake Fluid, and Brake Caliper work together to actuate Brake Pads?",
+      "expected_intents": [
+        "PROCESS",
+        "FUNCTION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Master Cylinder"
+    },
+    {
+      "question_id": "Q23",
+      "domain": "Braking Systems",
+      "question": "What energy transformation occurs at the Brake Pads and what causes Brake Fade?",
+      "expected_intents": [
+        "PROCESS",
+        "CAUSE"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Brake Pads"
+    },
+    {
+      "question_id": "Q24",
+      "domain": "Braking Systems",
+      "question": "What category of system is the Anti-lock Braking System and what components does it consist of?",
+      "expected_intents": [
+        "CLASSIFICATION",
+        "COMPOSITION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Anti-lock Braking System"
+    },
+    {
+      "question_id": "Q25",
+      "domain": "Braking Systems",
+      "question": "What does the ABS Module prevent, what sensors does it rely on, and what do those sensors monitor?",
+      "expected_intents": [
+        "PURPOSE",
+        "RELATIONSHIP",
+        "IDENTIFICATION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "ABS Module"
+    },
+    {
+      "question_id": "Q26",
+      "domain": "Braking Systems",
+      "question": "At what hydraulic pressure range does the Hydraulic Braking System typically operate?",
+      "expected_intents": [
+        "QUANTITY"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Hydraulic Braking System"
+    },
+    {
+      "question_id": "Q27",
+      "domain": "Steering and Suspension",
+      "question": "What parts does the Rack-and-Pinion Steering System consist of and where is it located?",
+      "expected_intents": [
+        "COMPOSITION",
+        "LOCATION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Rack-and-Pinion Steering System"
+    },
+    {
+      "question_id": "Q28",
+      "domain": "Steering and Suspension",
+      "question": "What assists the Steering Column and what monitors the Steering Wheel?",
+      "expected_intents": [
+        "FUNCTION",
+        "IDENTIFICATION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Steering Wheel"
+    },
+    {
+      "question_id": "Q29",
+      "domain": "Steering and Suspension",
+      "question": "What components does the Suspension System consist of?",
+      "expected_intents": [
+        "COMPOSITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Suspension System"
+    },
+    {
+      "question_id": "Q30",
+      "domain": "Steering and Suspension",
+      "question": "What are the functions of the Coil Spring, Shock Absorber, and Sway Bar?",
+      "expected_intents": [
+        "FUNCTION",
+        "EFFECT"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Suspension System"
+    },
+    {
+      "question_id": "Q31",
+      "domain": "Steering and Suspension",
+      "question": "What causes Steering Vibration?",
+      "expected_intents": [
+        "CAUSE"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Steering Vibration"
+    },
+    {
+      "question_id": "Q32",
+      "domain": "Electrical Systems",
+      "question": "What components does the Vehicle Electrical System consist of?",
+      "expected_intents": [
+        "COMPOSITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Vehicle Electrical System"
+    },
+    {
+      "question_id": "Q33",
+      "domain": "Electrical Systems",
+      "question": "Where is the Alternator mounted, what does it charge, and at what voltage does it operate?",
+      "expected_intents": [
+        "LOCATION",
+        "FUNCTION",
+        "QUANTITY"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Alternator"
+    },
+    {
+      "question_id": "Q34",
+      "domain": "Electrical Systems",
+      "question": "What does the Voltage Regulator regulate?",
+      "expected_intents": [
+        "FUNCTION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Voltage Regulator"
+    },
+    {
+      "question_id": "Q35",
+      "domain": "Electrical Systems",
+      "question": "How do the 12V Lead-Acid Battery and Starter Motor start the Internal Combustion Engine?",
+      "expected_intents": [
+        "RELATIONSHIP",
+        "FUNCTION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Starter Motor"
+    },
+    {
+      "question_id": "Q36",
+      "domain": "Electrical Systems",
+      "question": "Which sensors does the Engine Control Unit monitor and how does it interact with the ABS Module?",
+      "expected_intents": [
+        "IDENTIFICATION",
+        "RELATIONSHIP"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Engine Control Unit"
+    },
+    {
+      "question_id": "Q37",
+      "domain": "Electrical Systems",
+      "question": "What causes Electrical Brownout?",
+      "expected_intents": [
+        "CAUSE"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Electrical Brownout"
+    },
+    {
+      "question_id": "Q38",
+      "domain": "Electric Vehicle Systems",
+      "question": "What components does the Electric Vehicle Powertrain consist of?",
+      "expected_intents": [
+        "COMPOSITION"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "Electric Vehicle Powertrain"
+    },
+    {
+      "question_id": "Q39",
+      "domain": "Electric Vehicle Systems",
+      "question": "Where is the Lithium-Ion Traction Battery Pack mounted, what does it store, and at what voltage does it operate?",
+      "expected_intents": [
+        "LOCATION",
+        "FUNCTION",
+        "QUANTITY"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Lithium-Ion Traction Battery Pack"
+    },
+    {
+      "question_id": "Q40",
+      "domain": "Electric Vehicle Systems",
+      "question": "What parameters does the Battery Management System monitor and what failure mode does it prevent?",
+      "expected_intents": [
+        "IDENTIFICATION",
+        "PURPOSE"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Battery Management System"
+    },
+    {
+      "question_id": "Q41",
+      "domain": "Electric Vehicle Systems",
+      "question": "How does the Traction Inverter convert power and supply the Permanent Magnet Synchronous Motor?",
+      "expected_intents": [
+        "PROCESS",
+        "RELATIONSHIP"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Traction Inverter"
+    },
+    {
+      "question_id": "Q42",
+      "domain": "Electric Vehicle Systems",
+      "question": "Compare Hydraulic Braking System and Regenerative Braking System in terms of energy transformation.",
+      "expected_intents": [
+        "COMPARISON",
+        "PROCESS"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Regenerative Braking System"
+    },
+    {
+      "question_id": "Q43",
+      "domain": "Electric Vehicle Systems",
+      "question": "What components cool the Traction Battery Pack and Traction Inverter, and what charges the Traction Battery Pack?",
+      "expected_intents": [
+        "FUNCTION",
+        "RELATIONSHIP"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "Lithium-Ion Traction Battery Pack"
+    },
+    {
+      "question_id": "Q44",
+      "domain": "Electric Vehicle Systems",
+      "question": "How does the DC-DC Converter interact with the 12V Lead-Acid Battery?",
+      "expected_intents": [
+        "RELATIONSHIP",
+        "FUNCTION"
+      ],
+      "is_multi_intent": true,
+      "anchor_entity": "DC-DC Converter"
+    },
+    {
+      "question_id": "Q45",
+      "domain": "Electric Vehicle Systems",
+      "question": "What causes EV Range Reduction?",
+      "expected_intents": [
+        "CAUSE"
+      ],
+      "is_multi_intent": false,
+      "anchor_entity": "EV Range Reduction"
+    }
+  ]
+}
