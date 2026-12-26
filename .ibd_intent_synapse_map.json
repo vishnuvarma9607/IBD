@@ -1,0 +1,197 @@
+{
+  "registry_version": 21,
+  "intent_synapse_sets": {
+    "DEFINITION": [
+      "syn_type_0002",
+      "syn_type_0021",
+      "syn_type_0023",
+      "syn_type_0028",
+      "syn_type_0038"
+    ],
+    "IDENTIFICATION": [
+      "syn_type_0015",
+      "syn_type_0024",
+      "syn_type_0026",
+      "syn_type_0035",
+      "syn_type_0044",
+      "syn_type_0060",
+      "syn_type_0077"
+    ],
+    "DESCRIPTION": [
+      "syn_type_0019",
+      "syn_type_0021",
+      "syn_type_0027",
+      "syn_type_0028",
+      "syn_type_0042",
+      "syn_type_0051",
+      "syn_type_0083"
+    ],
+    "CLASSIFICATION": [
+      "syn_type_0002",
+      "syn_type_0020",
+      "syn_type_0035",
+      "syn_type_0038",
+      "syn_type_0061"
+    ],
+    "COMPOSITION": [
+      "syn_type_0007",
+      "syn_type_0008",
+      "syn_type_0022",
+      "syn_type_0027",
+      "syn_type_0048",
+      "syn_type_0082"
+    ],
+    "FUNCTION": [
+      "syn_type_0014",
+      "syn_type_0025",
+      "syn_type_0043",
+      "syn_type_0050",
+      "syn_type_0053",
+      "syn_type_0065",
+      "syn_type_0068",
+      "syn_type_0069",
+      "syn_type_0070",
+      "syn_type_0071",
+      "syn_type_0072",
+      "syn_type_0073",
+      "syn_type_0074",
+      "syn_type_0075",
+      "syn_type_0076",
+      "syn_type_0077",
+      "syn_type_0079",
+      "syn_type_0080",
+      "syn_type_0081",
+      "syn_type_0082",
+      "syn_type_0084",
+      "syn_type_0085",
+      "syn_type_0086"
+    ],
+    "PURPOSE": [
+      "syn_type_0010",
+      "syn_type_0014",
+      "syn_type_0029",
+      "syn_type_0036",
+      "syn_type_0058",
+      "syn_type_0072",
+      "syn_type_0075",
+      "syn_type_0078"
+    ],
+    "CAUSE": [
+      "syn_type_0003",
+      "syn_type_0004",
+      "syn_type_0010",
+      "syn_type_0039",
+      "syn_type_0055",
+      "syn_type_0057",
+      "syn_type_0068",
+      "syn_type_0076",
+      "syn_type_0078"
+    ],
+    "EFFECT": [
+      "syn_type_0001",
+      "syn_type_0004",
+      "syn_type_0012",
+      "syn_type_0034",
+      "syn_type_0039",
+      "syn_type_0057",
+      "syn_type_0070",
+      "syn_type_0072",
+      "syn_type_0073",
+      "syn_type_0078",
+      "syn_type_0079",
+      "syn_type_0080",
+      "syn_type_0087"
+    ],
+    "PROCESS": [
+      "syn_type_0011",
+      "syn_type_0016",
+      "syn_type_0031",
+      "syn_type_0047",
+      "syn_type_0052",
+      "syn_type_0053",
+      "syn_type_0055",
+      "syn_type_0064",
+      "syn_type_0068",
+      "syn_type_0070",
+      "syn_type_0073",
+      "syn_type_0074",
+      "syn_type_0075",
+      "syn_type_0076",
+      "syn_type_0080"
+    ],
+    "COMPARISON": [
+      "syn_type_0005",
+      "syn_type_0013",
+      "syn_type_0018",
+      "syn_type_0028",
+      "syn_type_0033",
+      "syn_type_0040",
+      "syn_type_0059",
+      "syn_type_0060"
+    ],
+    "RELATIONSHIP": [
+      "syn_type_0006",
+      "syn_type_0037",
+      "syn_type_0048",
+      "syn_type_0054",
+      "syn_type_0055",
+      "syn_type_0062",
+      "syn_type_0063"
+    ],
+    "LOCATION": [
+      "syn_type_0008",
+      "syn_type_0017",
+      "syn_type_0041",
+      "syn_type_0042",
+      "syn_type_0046",
+      "syn_type_0048"
+    ],
+    "PROCEDURE": [
+      "syn_type_0009",
+      "syn_type_0016",
+      "syn_type_0031",
+      "syn_type_0052",
+      "syn_type_0053",
+      "syn_type_0055",
+      "syn_type_0066",
+      "syn_type_0067"
+    ],
+    "QUANTITY": [
+      "syn_type_0030",
+      "syn_type_0032",
+      "syn_type_0033",
+      "syn_type_0045",
+      "syn_type_0049",
+      "syn_type_0055",
+      "syn_type_0056",
+      "syn_type_0077"
+    ]
+  },
+  "mapping_resolutions": [
+    {
+      "intent": "CAUSE",
+      "entry": "depends_on",
+      "resolved_id": "syn_type_0055",
+      "resolved_name": "requires",
+      "status": "reused_alias_equivalent",
+      "explanation": "'depends_on' is not one of the 67 canonical type names; resolved via registered alias to canonical 'requires' (syn_type_0055)."
+    },
+    {
+      "intent": "RELATIONSHIP",
+      "entry": "depends_on",
+      "resolved_id": "syn_type_0055",
+      "resolved_name": "requires",
+      "status": "reused_alias_equivalent",
+      "explanation": "'depends_on' is not one of the 67 canonical type names; resolved via registered alias to canonical 'requires' (syn_type_0055)."
+    },
+    {
+      "intent": "QUANTITY",
+      "entry": "depends_on",
+      "resolved_id": "syn_type_0055",
+      "resolved_name": "requires",
+      "status": "reused_alias_equivalent",
+      "explanation": "'depends_on' is not one of the 67 canonical type names; resolved via registered alias to canonical 'requires' (syn_type_0055)."
+    }
+  ],
+  "unresolved_entries": []
+}

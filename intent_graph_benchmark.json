@@ -1,0 +1,327 @@
+{
+  "dataset": {
+    "nodes": 156,
+    "synapse_types": 87,
+    "synapses": 157,
+    "max_depth": 3,
+    "traversal_reps": 10,
+    "bidirectional": true,
+    "engine_a_adj_build_ms": 0.0292
+  },
+  "results": [
+    {
+      "id": "Q1_Definition",
+      "query": "What is an internal combustion engine?",
+      "start_node_id": 1,
+      "start_node_name": "Internal Combustion Engine",
+      "classified_intents": [
+        "DEFINITION"
+      ],
+      "confidence": 0.95,
+      "fallback_used": false,
+      "per_intent_set_sizes": {
+        "DEFINITION": 5
+      },
+      "active_synapse_count": 5,
+      "duplicates_eliminated_in_union": 0,
+      "timings_ms": {
+        "intent_classification_ms": 808.849,
+        "synapse_set_retrieval_ms": 0.00475,
+        "set_union_ms": 0.01887,
+        "node_retrieval_ms": 0.59658,
+        "graph_construction_ms": 0.01,
+        "non_traversal_overhead_ms": 809.479,
+        "engine_b_bfs_traversal_ms": 0.00213,
+        "engine_b_dfs_traversal_ms": 0.00219,
+        "engine_b_bfs_total_latency_ms": 809.481,
+        "engine_b_dfs_total_latency_ms": 809.481,
+        "engine_a_bfs_traversal_ms": 0.00615,
+        "engine_a_dfs_traversal_ms": 0.00742
+      },
+      "bfs_comparison": {
+        "engine_a_nodes_visited": 42,
+        "engine_b_nodes_visited": 2,
+        "engine_a_edges_examined": 75,
+        "engine_b_edges_examined": 2,
+        "edge_reduction_pct": 97.33,
+        "traversal_only_speedup": 2.89,
+        "end_to_end_ratio_B_over_A": 131708.6,
+        "engine_a_memory_kb": 5.539,
+        "engine_b_memory_kb": 2.519,
+        "engine_a_coverage_pct": 100.0,
+        "engine_b_coverage_pct": 100.0
+      },
+      "dfs_comparison": {
+        "engine_a_nodes_visited": 42,
+        "engine_b_nodes_visited": 2,
+        "engine_a_edges_examined": 75,
+        "engine_b_edges_examined": 2,
+        "edge_reduction_pct": 97.33,
+        "traversal_only_speedup": 3.39
+      }
+    },
+    {
+      "id": "Q2_Crankshaft_Function",
+      "query": "What is the function of a crankshaft?",
+      "start_node_id": 6,
+      "start_node_name": "Crankshaft",
+      "classified_intents": [
+        "FUNCTION"
+      ],
+      "confidence": 0.95,
+      "fallback_used": false,
+      "per_intent_set_sizes": {
+        "FUNCTION": 23
+      },
+      "active_synapse_count": 23,
+      "duplicates_eliminated_in_union": 0,
+      "timings_ms": {
+        "intent_classification_ms": 769.22,
+        "synapse_set_retrieval_ms": 0.00608,
+        "set_union_ms": 0.03004,
+        "node_retrieval_ms": 0.60558,
+        "graph_construction_ms": 0.00988,
+        "non_traversal_overhead_ms": 769.872,
+        "engine_b_bfs_traversal_ms": 0.00492,
+        "engine_b_dfs_traversal_ms": 0.005,
+        "engine_b_bfs_total_latency_ms": 769.876,
+        "engine_b_dfs_total_latency_ms": 769.877,
+        "engine_a_bfs_traversal_ms": 0.00548,
+        "engine_a_dfs_traversal_ms": 0.00602
+      },
+      "bfs_comparison": {
+        "engine_a_nodes_visited": 37,
+        "engine_b_nodes_visited": 2,
+        "engine_a_edges_examined": 65,
+        "engine_b_edges_examined": 2,
+        "edge_reduction_pct": 96.92,
+        "traversal_only_speedup": 1.11,
+        "end_to_end_ratio_B_over_A": 140501.2,
+        "engine_a_memory_kb": 5.375,
+        "engine_b_memory_kb": 2.517,
+        "engine_a_coverage_pct": 100.0,
+        "engine_b_coverage_pct": 100.0
+      },
+      "dfs_comparison": {
+        "engine_a_nodes_visited": 32,
+        "engine_b_nodes_visited": 2,
+        "engine_a_edges_examined": 58,
+        "engine_b_edges_examined": 2,
+        "edge_reduction_pct": 96.55,
+        "traversal_only_speedup": 1.2
+      }
+    },
+    {
+      "id": "Q3_Cooling_Process",
+      "query": "How does the cooling system cool the engine block?",
+      "start_node_id": 27,
+      "start_node_name": "Cooling System",
+      "classified_intents": [
+        "FUNCTION",
+        "DESCRIPTION"
+      ],
+      "confidence": 0.95,
+      "fallback_used": false,
+      "per_intent_set_sizes": {
+        "FUNCTION": 23,
+        "DESCRIPTION": 7
+      },
+      "active_synapse_count": 30,
+      "duplicates_eliminated_in_union": 0,
+      "timings_ms": {
+        "intent_classification_ms": 833.544,
+        "synapse_set_retrieval_ms": 0.00579,
+        "set_union_ms": 0.03021,
+        "node_retrieval_ms": 0.719,
+        "graph_construction_ms": 0.01929,
+        "non_traversal_overhead_ms": 834.318,
+        "engine_b_bfs_traversal_ms": 0.00296,
+        "engine_b_dfs_traversal_ms": 0.00283,
+        "engine_b_bfs_total_latency_ms": 834.321,
+        "engine_b_dfs_total_latency_ms": 834.321,
+        "engine_a_bfs_traversal_ms": 0.00269,
+        "engine_a_dfs_traversal_ms": 0.00329
+      },
+      "bfs_comparison": {
+        "engine_a_nodes_visited": 15,
+        "engine_b_nodes_visited": 1,
+        "engine_a_edges_examined": 29,
+        "engine_b_edges_examined": 0,
+        "edge_reduction_pct": 100.0,
+        "traversal_only_speedup": 0.91,
+        "end_to_end_ratio_B_over_A": 310445.1,
+        "engine_a_memory_kb": 2.93,
+        "engine_b_memory_kb": 2.411,
+        "engine_a_coverage_pct": 100.0,
+        "engine_b_coverage_pct": 25.0
+      },
+      "dfs_comparison": {
+        "engine_a_nodes_visited": 15,
+        "engine_b_nodes_visited": 1,
+        "engine_a_edges_examined": 29,
+        "engine_b_edges_examined": 0,
+        "edge_reduction_pct": 100.0,
+        "traversal_only_speedup": 1.16
+      }
+    },
+    {
+      "id": "Q4_Overheating_Causes",
+      "query": "What causes engine overheating and how can it be prevented?",
+      "start_node_id": 37,
+      "start_node_name": "Engine Overheating",
+      "classified_intents": [
+        "CAUSE",
+        "PROCEDURE"
+      ],
+      "confidence": 0.95,
+      "fallback_used": false,
+      "per_intent_set_sizes": {
+        "CAUSE": 9,
+        "PROCEDURE": 8
+      },
+      "active_synapse_count": 16,
+      "duplicates_eliminated_in_union": 1,
+      "timings_ms": {
+        "intent_classification_ms": 821.371,
+        "synapse_set_retrieval_ms": 0.0045,
+        "set_union_ms": 0.01933,
+        "node_retrieval_ms": 0.58442,
+        "graph_construction_ms": 0.00858,
+        "non_traversal_overhead_ms": 821.988,
+        "engine_b_bfs_traversal_ms": 0.00715,
+        "engine_b_dfs_traversal_ms": 0.00742,
+        "engine_b_bfs_total_latency_ms": 821.995,
+        "engine_b_dfs_total_latency_ms": 821.995,
+        "engine_a_bfs_traversal_ms": 0.00092,
+        "engine_a_dfs_traversal_ms": 0.00094
+      },
+      "bfs_comparison": {
+        "engine_a_nodes_visited": 4,
+        "engine_b_nodes_visited": 4,
+        "engine_a_edges_examined": 6,
+        "engine_b_edges_examined": 6,
+        "edge_reduction_pct": 0.0,
+        "traversal_only_speedup": 0.13,
+        "end_to_end_ratio_B_over_A": 896884.9,
+        "engine_a_memory_kb": 2.023,
+        "engine_b_memory_kb": 2.664,
+        "engine_a_coverage_pct": 100.0,
+        "engine_b_coverage_pct": 100.0
+      },
+      "dfs_comparison": {
+        "engine_a_nodes_visited": 4,
+        "engine_b_nodes_visited": 4,
+        "engine_a_edges_examined": 6,
+        "engine_b_edges_examined": 6,
+        "edge_reduction_pct": 0.0,
+        "traversal_only_speedup": 0.13
+      }
+    },
+    {
+      "id": "Q5_Braking_Comparison",
+      "query": "Compare hydraulic braking system and regenerative braking system.",
+      "start_node_id": 51,
+      "start_node_name": "Hydraulic Braking System",
+      "classified_intents": [
+        "COMPARISON",
+        "CLASSIFICATION"
+      ],
+      "confidence": 0.93,
+      "fallback_used": false,
+      "per_intent_set_sizes": {
+        "COMPARISON": 8,
+        "CLASSIFICATION": 5
+      },
+      "active_synapse_count": 13,
+      "duplicates_eliminated_in_union": 0,
+      "timings_ms": {
+        "intent_classification_ms": 929.291,
+        "synapse_set_retrieval_ms": 0.00446,
+        "set_union_ms": 0.01946,
+        "node_retrieval_ms": 0.62733,
+        "graph_construction_ms": 0.00767,
+        "non_traversal_overhead_ms": 929.95,
+        "engine_b_bfs_traversal_ms": 0.00313,
+        "engine_b_dfs_traversal_ms": 0.00321,
+        "engine_b_bfs_total_latency_ms": 929.953,
+        "engine_b_dfs_total_latency_ms": 929.953,
+        "engine_a_bfs_traversal_ms": 0.00231,
+        "engine_a_dfs_traversal_ms": 0.00281
+      },
+      "bfs_comparison": {
+        "engine_a_nodes_visited": 12,
+        "engine_b_nodes_visited": 2,
+        "engine_a_edges_examined": 27,
+        "engine_b_edges_examined": 2,
+        "edge_reduction_pct": 92.59,
+        "traversal_only_speedup": 0.74,
+        "end_to_end_ratio_B_over_A": 402141.9,
+        "engine_a_memory_kb": 2.93,
+        "engine_b_memory_kb": 2.533,
+        "engine_a_coverage_pct": 100.0,
+        "engine_b_coverage_pct": 50.0
+      },
+      "dfs_comparison": {
+        "engine_a_nodes_visited": 12,
+        "engine_b_nodes_visited": 2,
+        "engine_a_edges_examined": 27,
+        "engine_b_edges_examined": 2,
+        "edge_reduction_pct": 92.59,
+        "traversal_only_speedup": 0.88
+      }
+    },
+    {
+      "id": "Q6_Component_Relationship",
+      "query": "How does a connecting rod relate to the crankshaft?",
+      "start_node_id": 151,
+      "start_node_name": "connecting rod",
+      "classified_intents": [
+        "RELATIONSHIP",
+        "FUNCTION"
+      ],
+      "confidence": 0.95,
+      "fallback_used": false,
+      "per_intent_set_sizes": {
+        "RELATIONSHIP": 7,
+        "FUNCTION": 23
+      },
+      "active_synapse_count": 30,
+      "duplicates_eliminated_in_union": 0,
+      "timings_ms": {
+        "intent_classification_ms": 873.695,
+        "synapse_set_retrieval_ms": 0.00508,
+        "set_union_ms": 0.02579,
+        "node_retrieval_ms": 1.15192,
+        "graph_construction_ms": 0.01287,
+        "non_traversal_overhead_ms": 874.891,
+        "engine_b_bfs_traversal_ms": 0.02123,
+        "engine_b_dfs_traversal_ms": 0.02237,
+        "engine_b_bfs_total_latency_ms": 874.912,
+        "engine_b_dfs_total_latency_ms": 874.913,
+        "engine_a_bfs_traversal_ms": 0.0041,
+        "engine_a_dfs_traversal_ms": 0.005
+      },
+      "bfs_comparison": {
+        "engine_a_nodes_visited": 31,
+        "engine_b_nodes_visited": 15,
+        "engine_a_edges_examined": 49,
+        "engine_b_edges_examined": 22,
+        "edge_reduction_pct": 55.1,
+        "traversal_only_speedup": 0.19,
+        "end_to_end_ratio_B_over_A": 213159.2,
+        "engine_a_memory_kb": 5.297,
+        "engine_b_memory_kb": 3.6,
+        "engine_a_coverage_pct": 100.0,
+        "engine_b_coverage_pct": 100.0
+      },
+      "dfs_comparison": {
+        "engine_a_nodes_visited": 31,
+        "engine_b_nodes_visited": 15,
+        "engine_a_edges_examined": 49,
+        "engine_b_edges_examined": 22,
+        "edge_reduction_pct": 55.1,
+        "traversal_only_speedup": 0.22
+      }
+    }
+  ]
+}
